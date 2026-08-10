@@ -31,7 +31,7 @@ export type Reward = {
   value: string;
 };
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000/api";
+const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "https://shimmering-strength-production-5bd6.up.railway.app";
 
 function queryString(params: Record<string, string | number | undefined>) {
   const q = new URLSearchParams();

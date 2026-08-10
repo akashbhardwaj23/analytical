@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from app.db import Base, SessionLocal, engine
 from app.models import Account, Reward, Redemption, Transaction
-from app.services import calculate_coins
+from app.service import calculate_coins
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_FILE = ROOT / "data" / "transactions.json"

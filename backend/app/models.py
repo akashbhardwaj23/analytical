@@ -1,7 +1,7 @@
 from datetime import datetime
 from decimal import Decimal
 
-from sqlalchemy import DATETIME, ForeignKey, Integer, Numeric,String, Text,UniqueConstraint
+from sqlalchemy import DateTime, ForeignKey, Integer, Numeric,String, Text,UniqueConstraint
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from .db import Base
@@ -40,7 +40,7 @@ class Transaction(Base):
     )
 
     timestamp : Mapped[datetime] = mapped_column(
-        DATETIME(timezone=True),
+        DateTime(timezone=True),
         nullable=False,
         index=True
     )
@@ -117,7 +117,7 @@ class Redemption(Base):
         Integer, 
         nullable=False)
     created_at: Mapped[datetime] = mapped_column(
-        DATETIME(timezone=True), 
+        DateTime(timezone=True), 
         nullable=False)
 
     accounts: Mapped[Account] = relationship(
