@@ -10,7 +10,7 @@ app = FastAPI(title="Digital Alpha Dashboard API", version="1.0.0")
 
 origins = [
     origin.strip()
-    for origin in os.getenv("CORS_ORIGINS", "*").split(",")
+    for origin in os.getenv("CORS_ORIGINS", "https://analytical-ivory.vercel.app/").split(",")
     if origin.strip()
 ]
 
